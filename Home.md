@@ -9,8 +9,8 @@ This is a simple Network Incident (probes on website and routers) tracking and r
 * Includes a sample powershell and python3 scripts for loading incident from a device.
 
 ## Installation Instructions ##
-* [Installation of development NSG.NetIncident4.Core](https://github.com/PHuhn/net-incident/wiki/Installation-of-NSG.WebSrv-(Web-API))
-* [Installation of the Angular CLI net-incident application](https://github.com/PHuhn/net-incident/wiki/Installation-of-Angular-net-incident)
+* [Installation of development NSG.NetIncident4.Core](https://github.com/PHuhn/Net.Incident4/wiki/Installation-of-NSG-NetIncident4-Core-(Web-API-and-Identity))
+* [Installation of the Angular CLI net-incident application](https://github.com/PHuhn/Net.Incident4/wiki/Installation-of-Angular-net-incident-frontend)
 
 ## Other Instructions ##
 * [Testing of the Angular CLI net-incident application](https://github.com/PHuhn/net-incident/wiki/Testing-Angular-net-incident-application)
