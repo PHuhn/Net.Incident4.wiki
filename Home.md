@@ -14,6 +14,6 @@ This is a simple Network Incident (probes on website and routers) tracking and r
 
 ## Other Instructions ##
 * [Testing of the Angular CLI net-incident application](https://github.com/PHuhn/net-incident/wiki/Testing-Angular-net-incident-application)
-* [UI Help - w/screenshots](https://github.com/PHuhn/net-incident/wiki/UI-Help)
+* [UI User Guide (Help) - w/screenshots](https://github.com/PHuhn/Net.Incident4/wiki/UI-User-Guide)
 * [Loading Network Incident Logs from Netgear Router](https://github.com/PHuhn/net-incident/wiki/Loading-Network-Incident-Logs)
 
